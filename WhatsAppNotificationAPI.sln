@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34525.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhatsAppNotificationAPI", "WhatsAppNotificationAPI\WhatsAppNotificationAPI.csproj", "{200D71B5-BC67-4929-8132-88DB0031AD50}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhatsAppNotificationAPI.Common", "WhatsAppNotificationAPI.Common\WhatsAppNotificationAPI.Common.csproj", "{92EADF7A-39FB-46D4-B875-38D8F49E5DF0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhatsAppNotificationAPI.Infrastructure", "WhatsAppNotificationAPI.Infrastructure\WhatsAppNotificationAPI.Infrastructure.csproj", "{5D697470-FF56-4019-9932-AF9F7A9D7AD1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhatsAppNotificationAPI.Core", "WhatsAppNotificationAPI.Core\WhatsAppNotificationAPI.Core.csproj", "{20464376-294E-45EC-9587-6E4242E825E2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhatsAppNotificationAPI.Application", "WhatsAppNotificationAPI.Application\WhatsAppNotificationAPI.Application.csproj", "{E708F2B0-901A-43A4-AB9F-036F6166BAB7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WhatsAppNotificationAPI.Tests", "WhatsAppNotificationAPI.Tests\WhatsAppNotificationAPI.Tests.csproj", "{0A01522D-B3BD-47A3-B1EC-83B33D5B2E98}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{200D71B5-BC67-4929-8132-88DB0031AD50}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{200D71B5-BC67-4929-8132-88DB0031AD50}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{200D71B5-BC67-4929-8132-88DB0031AD50}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{200D71B5-BC67-4929-8132-88DB0031AD50}.Release|Any CPU.Build.0 = Release|Any CPU
+		{92EADF7A-39FB-46D4-B875-38D8F49E5DF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92EADF7A-39FB-46D4-B875-38D8F49E5DF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92EADF7A-39FB-46D4-B875-38D8F49E5DF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92EADF7A-39FB-46D4-B875-38D8F49E5DF0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5D697470-FF56-4019-9932-AF9F7A9D7AD1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D697470-FF56-4019-9932-AF9F7A9D7AD1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5D697470-FF56-4019-9932-AF9F7A9D7AD1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D697470-FF56-4019-9932-AF9F7A9D7AD1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{20464376-294E-45EC-9587-6E4242E825E2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20464376-294E-45EC-9587-6E4242E825E2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20464376-294E-45EC-9587-6E4242E825E2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20464376-294E-45EC-9587-6E4242E825E2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E708F2B0-901A-43A4-AB9F-036F6166BAB7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E708F2B0-901A-43A4-AB9F-036F6166BAB7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E708F2B0-901A-43A4-AB9F-036F6166BAB7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E708F2B0-901A-43A4-AB9F-036F6166BAB7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0A01522D-B3BD-47A3-B1EC-83B33D5B2E98}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A01522D-B3BD-47A3-B1EC-83B33D5B2E98}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0A01522D-B3BD-47A3-B1EC-83B33D5B2E98}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A01522D-B3BD-47A3-B1EC-83B33D5B2E98}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9E081FA9-6095-4BF0-844F-C2573D1A9961}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,6 @@
+@WhatsAppNotificationAPI_HostAddress = http://localhost:5199
+
+GET {{WhatsAppNotificationAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
